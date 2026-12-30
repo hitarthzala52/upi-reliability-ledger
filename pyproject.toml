@@ -1,0 +1,19 @@
+[project]
+name = "upi-reliability-ledger"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Hitarth Zala", email = "zalahitarth2731@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.66.1",
+]
+
+[project.scripts]
+upi-reliability-ledger = "upi_reliability_ledger:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
