@@ -1,0 +1,16 @@
+sources:
+  - name: raw_npci
+    database: upi_source   # Must match the 'alias' in profiles.yml
+    schema: raw_npci
+    tables:
+      - name: upi_banks_monthly
+        description: Monthly NPCI UPI transaction volume (in millions) and value (in INR crores) by bank, including a flag indicating summary total rows.
+
+      - name: upi_apps_monthly
+        description: Monthly NPCI UPI transaction volume (in millions) and value (in INR crores) by application, broken down across customer, B2C, B2B, on-us, and total transactions.
+
+      - name: ipo_mandate_creation
+        description: Monthly NPCI IPO mandate creation volume and approval, business-decline, and technical-decline percentages by remitter bank.
+
+      - name: upi_ecosystem_monthly
+        description: Monthly NPCI aggregate UPI ecosystem metrics, including live bank count, total transaction volume (in millions), and total value (in INR crores).

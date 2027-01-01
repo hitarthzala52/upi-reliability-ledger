@@ -8,6 +8,8 @@ wheels/
 
 # Virtual environments
 .venv
+.vscode
 
 # Data files
 data/
+logs/
