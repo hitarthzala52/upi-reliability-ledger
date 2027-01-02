@@ -1,0 +1,91 @@
+models:
+  - name: stg__raw_npci__ipo_mandate_creation
+    description: Monthly IPO mandate creation stats for the top 10 remitter banks, typed from raw NPCI data.
+    columns:
+      - name: sr_no
+        description: Bank's rank by volume that month. Changes month to month, not a bank ID.
+        data_tests:
+          - not_null
+      - name: period_month
+        description: First day of the reporting month, built from raw year + month.
+        data_tests:
+          - not_null
+      - name: bank_name_raw
+        description: Remitter bank name as published by NPCI. Standardised in intermediate.
+        data_tests:
+          - not_null
+      - name: total_volume
+        description: Number of IPO mandates created.
+      - name: approved_pct
+        description: Share of mandates approved.
+      - name: bd_pct
+        description: Business decline %, declined for customer-side reasons such as a wrong PIN or mandate limit.
+      - name: td_pct
+        description: Technical decline %, failed because of bank or system issues.
+
+  - name: stg__raw_npci__upi_apps_monthly
+    description: Monthly UPI transaction volume and value per payment app from NPCI, typed from raw data. Volumes are in millions, values in ₹ crore.
+    columns:
+      - name: period_month
+        description: First day of the reporting month.
+        data_tests:
+          - not_null
+      - name: app_name_raw
+        description: App name as published by NPCI. Blank names are turned into NULL here.
+        data_tests:
+          - not_null
+      - name: customer_transaction_vol_mn
+        description: Customer-initiated transactions.
+      - name: customer_transaction_value_cr
+      - name: b2c_transaction_vol_mn
+        description: Business-to-customer transactions.
+      - name: b2c_transaction_value_cr
+      - name: b2b_transaction_vol_mn
+        description: Business-to-business transactions.
+      - name: b2b_transaction_value_cr
+      - name: total_vol_mn
+        description: Total volume across all transaction types.
+      - name: total_value_cr
+      - name: onus_transaction_vol_mn
+        description: On-us transactions, where the payer and payee are on the same PSP.
+      - name: onus_transaction_value_cr
+
+  - name: stg__raw_npci__upi_banks_monthly
+    description: Monthly UPI transaction volume and value per bank from NPCI, typed from raw data. Each month also has an 'Others' row and a 'Total' row.
+    columns:
+      - name: period_month
+        description: First day of the reporting month.
+        data_tests:
+          - not_null
+      - name: bank_name_raw
+        description: Bank name as published by NPCI, including the 'Others' and 'Total' rows. Standardised in intermediate.
+        data_tests:
+          - not_null
+      - name: volume_mn
+        description: Transaction volume in millions.
+      - name: value_cr
+        description: Transaction value in ₹ crore.
+      - name: is_total
+        description: True only for the monthly 'Total' row. Filter it out before adding up or ranking banks.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [true,false]
+
+  - name: stg__raw_npci__upi_ecosystem_monthly
+    description: Monthly UPI totals for the whole ecosystem from NPCI, starting at UPI's launch in April 2016. One row per month.
+    columns:
+      - name: period_month
+        description: First day of the reporting month.
+        data_tests:
+          - not_null
+          - unique
+      - name: number_of_banks
+        description: Number of banks live on UPI that month.
+        data_tests:
+          - not_null
+      - name: volume_mn
+        description: Total UPI transaction volume in millions.
+      - name: value_cr
+        description: Total UPI transaction value in ₹ crore.

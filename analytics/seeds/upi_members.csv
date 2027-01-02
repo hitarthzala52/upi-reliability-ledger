@@ -1,0 +1,764 @@
+sr_no,bank_name,member_role
+1,"Abhinandan Urban Co-operative Bank, Amravati",Issuer
+2,Abhyudaya Co-operative Bank,Issuer
+3,Ace Co-operative Bank Ltd.,Issuer
+4,Adarniya P D Patilsaheb Sahakari Bank Ltd. Karad,Issuer
+5,"Adarsh Co-operative Bank, Rajasthan",Issuer
+6,Ahmedabad District Co-operative Bank,Issuer
+7,Ahmednagar Merchants Co-operative Bank Ltd.,Issuer
+8,Ahmednagar Shahar Sahakari Bank Maryadit,Issuer
+9,Airtel Payments Bank,PSP & Issuer
+10,Akhand Anand Co-operative Bank Ltd.,Issuer
+11,Alavi Co-operative Bank Ltd.,Issuer
+12,"Aman Sahakari Bank Ltd., Ichalkaranji",Issuer
+13,Amazon Pay (India) Private Limited,PSP & PPI Issuer
+14,Ambajogai Peoples Co-operative Bank Ltd.,Issuer
+15,Ambarnath Jai Hind Co-operative Bank Ltd.,Issuer
+16,Amreli Jilla Madhyastha Sahakari Bank Ltd.,Issuer
+17,Amreli Nagarik Sahakari Bank Ltd.,Issuer
+18,Apna Sahakari Bank Ltd.,Issuer
+19,Appasaheb Birnale Sahakari Bank Ltd. Dudhgaon,Issuer
+20,Arihant Urban Co-operative Bank Ltd.,Issuer
+21,Arunachal Pradesh Rural Bank,Issuer
+22,Arvind Sahakari Bank Ltd.,Issuer
+23,Assam Gramin Vikash Bank,Issuer
+24,Associate Co.Op. Bank Ltd.,Issuer
+25,Au Small Finance Bank,PSP & Issuer
+26,Axis Bank,PSP & Issuer
+27,Bajaj Finance Limited,PSP & PPI Issuer
+28,Balasinor Nagarik Sahakari Bank Ltd.,Issuer
+29,Balotra Urban Co-operative Bank Ltd.,Issuer
+30,Bandhan Bank Limited,PSP & Issuer
+31,Bank of America N.A.,Issuer
+32,Bank of Baroda,PSP & Issuer
+33,Bank of India,PSP & Issuer
+34,Bank of Maharashtra,PSP & Issuer
+35,Baran Nagrik Sahakari Bank Ltd.,Issuer
+36,Gujrat Gramin Bank,Issuer
+37,Uttar Pradesh Gramin Bank,Issuer
+38,Bassein Catholic Co-operative Bank Ltd.,Issuer
+39,Betul Nagrik Sahakari Bank Mydt,Issuer
+40,Bhadradri Co-operative Urban Bank Ltd.,Issuer
+41,Bhagini Nivedita Sahakari Bank Ltd.,Issuer
+42,Bhavna Rishi Co-operative Urban Bank Ltd.,Issuer
+43,Bhavnagar District Co-operative Bank Ltd.,Issuer
+44,Bhilwara Urban Co-operative Bank Ltd.,Issuer
+45,Bombay Mercantile Co-operative Bank Ltd.,Issuer
+46,Brahmadeodada Mane Sahakari Bank Ltd. Solapur,Issuer
+47,Canara Bank,PSP & Issuer
+48,Capital Small Finance Bank Ltd.,Issuer
+49,Central Bank of India,PSP & Issuer
+50,Andhra Pradesh Grameena Bank,PSP & Issuer
+51,Chartered Sahakari Bank Niyamitha,Issuer
+52,Chhattisgarh Rajya Gramin Bank,PSP & Issuer
+53,Chhattisgarh Rajya Sahakari Bank Mydt,Issuer
+54,Chittorgarh Urban Co-operative Bank Ltd.,Issuer
+55,Citibank Corporate,PSP & Issuer
+56,Citizen Co-operative Bank Ltd.,Issuer
+57,Citizen Credit Co-operative Bank Ltd.,Issuer
+58,Citizens Co-operative Bank Ltd.,Issuer
+59,City Union Bank,PSP & Issuer
+60,Coastal Area Local Bank,Issuer
+61,The Catholic Syrian Bank Limited,PSP & Issuer
+62,Cuddalore District Central Co-operative Bank,Issuer
+63,Daivadnya Sahakara Bank Niyamit,Issuer
+64,Bihar Gramin Bank,Issuer
+65,Dapoli Urban Co-operative Bank Ltd.,Issuer
+66,Darussalam Co-operative Urban Bank Ltd.,Issuer
+67,Dattatraya Maharaj Kalambe Jaoli Sahakari Bank Ltd.,Issuer
+68,Dausa Urban Co-operative Bank Ltd.,Issuer
+69,DBS Bank India Limited,PSP & Issuer
+70,DCB Bank Ltd.,PSP & Issuer
+71,Deendayal Nagri Sahakari Bank Ltd.,Issuer
+72,Deogiri Nagari Sahakari Bank Ltd.,Issuer
+73,Deutsche Bank,PSP & Issuer
+74,Dhanalakshmi Bank,PSP & Issuer
+75,Dhanera Mercantile Co-operative Bank Ltd.,Issuer
+76,Dharmapuri District Central Co-operative Bank Ltd.,Issuer
+77,Dhule Vikas Sahakari Bank Ltd.,Issuer
+78,Dindigul District Central Co-operative Bank,Issuer
+79,Dombivli Nagarik Sahakari Bank,PSP & Issuer
+80,Equitas Small Finance Bank,PSP & Issuer
+81,Eroute Technologies Private Limited,PSP & PPI Issuer
+82,ESAF Small Finance Bank Ltd.,PSP & Issuer
+83,Federal Bank,PSP & Issuer
+84,Fingrowth Co-operative Bank Ltd.,Issuer
+85,Fino Payments Bank,PSP & Issuer
+86,G P Parsik Sahakari Bank Ltd.,Issuer
+87,Godavari Urban Co-operative Bank Ltd. Nashik,Issuer
+88,Guardian Souharda Sahakari Bank Niyamita,Issuer
+89,Gujarat Ambuja Co-operative Bank Ltd.,Issuer
+90,Haveli Sahakari Bank Maryadit Moshi,Issuer
+91,HDFC Bank,PSP & Issuer
+92,Himachal Pradesh Gramin Bank,Issuer
+93,Himatnagar Nagarik Sahakari Bank Ltd.,Issuer
+94,HSBC Bank,PSP & Issuer
+95,Hutatma Sahakari Bank Ltd.,Issuer
+96,ICICI Bank,PSP & Issuer
+97,IDBI Bank,PSP & Issuer
+98,IDFC First Bank Ltd.,PSP & Issuer
+99,India Post Payments Bank Limited,PSP & Issuer
+100,Indian Bank,PSP & Issuer
+101,Indian Overseas Bank,PSP & Issuer
+102,Indore Cloth Market Co-operative Bank Ltd.,Issuer
+103,Indore Paraspar Sahakari Bank Ltd. Indore,Issuer
+104,Indore Premier Co-operative Bank Ltd.,Issuer
+105,Indraprastha Sehkari Bank Ltd.,Issuer
+106,Indrayani Co-operative Bank Ltd.,Issuer
+107,IndusInd Bank,PSP & Issuer
+108,Irinjalakuda Town Co-operative Bank Ltd.,Issuer
+109,Jalgaon Janata Sahakari Bank Ltd. Jalgaon,Issuer
+110,Jalna Merchants Co.Op. Bank Ltd.,Issuer
+111,Jalore Nagrik Sahakari Bank Ltd.,Issuer
+112,Jamia Co-operative Bank Ltd.,Issuer
+113,Jammu And Kashmir Gramin Bank,PSP & Issuer
+114,Jana Small Finance Bank Ltd.,PSP & Issuer
+115,Janakalyan Sahakari Bank Ltd.,Issuer
+116,Janaseva Sahakari Bank Ltd.,Issuer
+117,"Janata Sahakari Bank, Pune",PSP & Issuer
+118,Janata Sahakari Bank Ltd. Ajara,Issuer
+119,Janatha Seva Co-operative Bank Ltd.,Issuer
+120,Jharkhand Rajya Gramin Bank,Issuer
+121,Jijamata Mahila Sahakari Bank Ltd.,Issuer
+122,Jila Sahakari Kendriya Bank Maryadit Raipur,Issuer
+123,Jila Sahakari Kendriya Bank Mydt Durg,Issuer
+124,Jila Sahkari Kendriya Bank Maryadit Khargone,Issuer
+125,Jio Payments Bank Ltd.,PSP & Issuer
+126,Jivan Commercial Co-operative Bank Ltd.,Issuer
+127,Jodhpur Nagrik Sahakari Bank Ltd.,Issuer
+128,Jogindra Central Co-operative Bank Ltd.,Issuer
+129,Kallappanna Awade Ichalkaranji Janata Sahakari Bank,Issuer
+130,Kalyan Janata Sahakari Bank,Issuer
+131,Kanaka Mahalakshmi Co-operative Bank Ltd.,Issuer
+132,Kancheepuram Central Co-operative Bank,Issuer
+133,Kankaria Maninagar Nagarik Sahakari Bank Ltd.,Issuer
+134,Kanyakumari District Central Co-operative Bank,Issuer
+135,Karnataka Bank,PSP & Issuer
+136,Karnataka Grameena Bank,Issuer
+137,Karnataka Mahila Sahakara Bank Niyamitha,Issuer
+138,Karur Vysya Bank,PSP & Issuer
+139,Kashmir Mercantile Co-operative Bank Ltd.,Issuer
+140,Kerala Gramin Bank,Issuer
+141,Kokan Mercantile Co-operative Bank Ltd.,Issuer
+142,Kolhapur Dist. Central Co-operative Bank Ltd.,Issuer
+143,Kolhapur Mahila Sahakari Bank Ltd. Kolhapur,Issuer
+144,Kotak Mahindra Bank,PSP & Issuer
+145,Kottayam Co-operative Urban Bank Ltd.,Issuer
+146,Koyana Sahakari Bank Ltd. Karad,Issuer
+147,Krishna Bhima Samruddhi Local Area Bank,Issuer
+148,Krishna Mercantile Co-operative Bank Ltd.,Issuer
+149,Laxmi UrbanCo-operative Bank Ltd. Latur,Issuer
+150,"Lic Employees Co-operative Bank Ltd., Udupi",Issuer
+151,Liluah Co-operative Bank Ltd.,Issuer
+152,LivQuik Technology (India) Private Limited,PSP & PPI Issuer
+153,Lokmangal Co-operative Bank Ltd. Solapur,Issuer
+154,Lonavala Sahakari Bank Ltd.,Issuer
+155,M S Co-operative Bank Limited,Issuer
+156,Madhya Pradesh Rajya Sahakari Bank Maryadit,Issuer
+157,Madurai District Central Co-operative Bank,Issuer
+158,GS Mahanagar Co-operative Bank,Issuer
+159,Mahanagar Nagrik Sahakari Bank Maryadit,Issuer
+160,Maharashtra Gramin Bank,Issuer
+161,Maharashtra Nagari Sahakari Bank Maryadit Latur,Issuer
+162,Mahatma Fule Urban Co-operative Bank Ltd. Amravati,Issuer
+163,Mahaveer Co-operative Urban Bank Ltd.,Issuer
+164,Mahesh Sahakari Bank Ltd.,Issuer
+165,Mahesh Urban Co-operative Bank Ltd. Parbhani,Issuer
+166,Mahila Nagrik Sahakari Bank Maryadit Mahasamund,Issuer
+167,Malviya Urban Co-operative Bank Ltd.,Issuer
+168,Manipur Rural Bank,Issuer
+169,Mann Deshi Mahila Sahakari Bank. Ltd.,Issuer
+170,Mansing Co-operative Bank Ltd.,Issuer
+171,Manvi Pattana Souharda Sahakari Bank Ni.,Issuer
+172,Maratha Co-operative Bank Ltd.,Issuer
+173,Meghalaya Rural Bank,Issuer
+174,Mehsana Urban Co-operative Bank,Issuer
+175,Mizoram Rural Bank,Issuer
+176,Model Co-operative Bank Ltd.,Issuer
+177,Moti Urban Co-operative Bank Ltd. Taloda,Issuer
+178,Muzaffarnagar District Co-operative Bank Ltd.,Issuer
+179,Nagarik Sahakari Bank Maryadit,Issuer
+180,Nagrik Sahakari Maryadit Gwalior,Issuer
+181,Nandani Sahakari Bank Ltd. Nandani,Issuer
+182,Navanagara Urban Co-operative Bank Ltd.,Issuer
+183,Navi Mumbai Co-operative Bank Ltd.,Issuer
+184,Navsarjan Industrial Co-operative Bank Ltd.,Issuer
+185,Nilgiris District Central Co-operative Bank,Issuer
+186,NKGSB Co-operative Bank,Issuer
+187,Northern Railway Primary Co-operative Bank,Issuer
+188,NSDL Payments Bank Limited,PSP & Issuer
+189,Nutan Nagarik Sahakari Bank Ltd.,PSP & Issuer
+190,One Mobikwik Systems Limited,PSP & PPI Issuer
+191,Pali Urban Co-operative Bank Limited,Issuer
+192,Palus Sahakari Bank Ltd.,Issuer
+193,Patan Nagarik Sahakari Bank Ltd.,Issuer
+194,Pavana Sahakari Bank Ltd.,Issuer
+195,Paypoint India Network Private Limited,PSP & PPI Issuer
+196,Peoples Co-operative Bank Ltd. Dholka,Issuer
+197,Peoples Urban Co-operative Bank Ltd.,Issuer
+198,Pine Labs Limited,PSP & PPI Issuer
+199,Poornawdi Nagrik Sahakari Bank Ltd.,Issuer
+200,Prerana Co-operative Bank Ltd.,Issuer
+201,Prime Co-operative Bank Ltd.,Issuer
+202,Priyadarshani Nagari Sahakari Bank Maryadit,Issuer
+203,Pudukottai District Central Co-operative Bank,Issuer
+204,Puduvai Bharathiar Grama Bank,Issuer
+205,Pune Cantonment Sahakari Bank Ltd.,Issuer
+206,Pune District Central Co-operative Bank Ltd.,Issuer
+207,Pune Peoples Co-operative Bank Ltd.,Issuer
+208,Pune Urban Co-operative Bank Ltd.,Issuer
+209,Punjab And Sind Bank,PSP & Issuer
+210,Punjab Gramin Bank,Issuer
+211,Punjab National Bank,PSP & Issuer
+212,Pusad Urban Co-operative Bank Ltd.,Issuer
+213,Rajadhani Co-operative Urban Bank Ltd.,Issuer
+214,Rajapur Urban Co-operative Bank Ltd.,Issuer
+215,Rajarambapu Sahakari Bank Ltd. Peth,Issuer
+216,Rajarshi Shahu Sahakari Bank Ltd.,Issuer
+217,Rajasthan Gramin Bank,Issuer
+218,Raje Vikramsinh Ghatage Co-operative Bank Ltd.Kagal,Issuer
+219,Rajgurunagar Sahakari Bank Ltd.,Issuer
+220,Rajkot Nagarik Sahakari Bank Ltd.,Issuer
+221,Rajkot Peoples Co-operative Bank Ltd.,Issuer
+222,Rajlaxmi Urban Co-operative Bank Ltd.,Issuer
+223,Ramanathapuram District Central Co-operative Bank,Issuer
+224,Rampur Zila Sahkari Bank Ltd.,Issuer
+225,Rani Channamma Mahila Sahakari Bank Niyamit,Issuer
+226,Ratnakar Bank Limited (RBL),PSP & Issuer
+227,Reserve Bank Employees Co-operative Bank Limited,Issuer
+228,SSLSA Kurundwad Urban Bank Ltd.,Issuer
+229,Sadalga Urban Souharda Sahakari Bank Niyamit,Issuer
+230,Sadhana Sahakari Bank Ltd.,Issuer
+231,Sadhana Sahakari Bank Ltd. Yes Bank,Issuer
+232,Saibaba Nagari Sahakari Bank Maryadit Sailu,Issuer
+233,Salem District Central Co-operative Bank,Issuer
+234,Samarth Sahakari Bank Ltd. Solapur,Issuer
+235,Samarth Sahakari Bank Maryadit Jalna,Issuer
+236,Samata Co-operative Development Bank Ltd.,Issuer
+237,Samata Sahakari Bank Ltd.,Issuer
+238,Sampada Sahakari Bank Ltd. Pune,Issuer
+239,Samruddhi Co-operative Bank Ltd. Nagpur,Issuer
+240,Sandur Pattana Souharda Sahakari Bank Ni,Issuer
+241,Sant Sopankaka Sahakari Bank Ltd.,Issuer
+242,Sarakari Naukarara Sahakari Bank Niyamat Vijayapur,Issuer
+243,Saraspur Nagarik Co-operative Bank Ltd.,Issuer
+244,Saraswat Co-operative Bank,Issuer
+245,Sardar Vallabhbhai Sahakari Bank Ltd.,Issuer
+246,Sarva Haryana Gramin Bank,Issuer
+247,Sarvodaya Commercial Co-operative Bank Ltd.,Issuer
+248,SBM Bank India Ltd.,PSP & Issuer
+249,SBPP Co-operative Bank Limited,Issuer
+250,"Sharad Sahakari Bank Ltd., Manchar",Issuer
+251,Shivalik Small Finance Bank Limited,PSP & Issuer
+252,Shramik Nagrik Sahakari Bank Ltd.,Issuer
+253,Shree Basaveshwar Urban Co-operative Bank Ltd.,Issuer
+254,Shree Dharati Co-operative Bank Ltd.,Issuer
+255,Shree Kadi Nagarik Sahakari Bank Ltd.,Issuer
+256,Shree Mahavir Sahakari Bank Ltd.,Issuer
+257,Shree Mahesh Co-operative Bank Ltd.,Issuer
+258,Shree Mahuva Nagrik Sahakari Bank Ltd.,Issuer
+259,Shri Panchganga Nagari Sahakari Bank Ltd.,Issuer
+260,Shree Vardhman Sahakari Bank Ltd.,Issuer
+261,Shree Warana Sahakari Bank Ltd.,Issuer
+262,Shri Adinath Co-operative Bank Ltd.,Issuer
+263,"Shri Anand Nagari Sahakari Bank Limited, Chandrapur",Issuer
+264,Shri Arihant Co-operative Bank Ltd.,Issuer
+265,Shri Basaveshwar Sahakari Bank Nyt.,Issuer
+266,Shri Bharat Urban Co-operative Bank Ltd.,Issuer
+267,Shri Chatrapati Shivaji Maharaj Sahakari Bank Niyamith,Issuer
+268,Shri Chhani Nagrik Sahkari Bank Ltd.,Issuer
+269,Shri Chhatrapati Rajarshi Shahu Urban Co-operative Bank Ltd. Beed,Issuer
+270,Shri Janata Sahakari Bank Ltd.Halol,Issuer
+271,Shri Mahalaxmi Co-operative Bank Ltd. Kolhapur,Issuer
+272,Shri Mahila Sewa Sahakari Bank Ltd.,Issuer
+273,Shri Rajkot District Co-operative Bank Ltd.,Issuer
+274,Shri Swami Samarth Sahakari Bank Ltd.,Issuer
+275,Shri Veershaiv Co-operative Bank Ltd.,Issuer
+276,Shri Yashwant Sahakari Bank Maryadit Kuditre,Issuer
+277,Shrikrishna Co-operative Bank Ltd. Umrer,Issuer
+278,Sindhudurg District Central Co-operative Bank Ltd.,Issuer
+279,Sivagangai District Central Co-operative Bank,Issuer
+280,Smriti Nagrik Sahakari Bank Maryadit Mandsaur,Issuer
+281,Spice Money Limited,PSP & PPI Issuer
+282,Sree Charan Souhardha Co-operative Bank Ltd.,Issuer
+283,Sreenidhi Souharda Sahakari Bank Niyamitha,Issuer
+284,Sri Rama Co-operative Bank Limited,Issuer
+285,Sri Seetharaghava Souharda Sahakara Bank Niyamitha,Issuer
+286,Sri Sudha Co-operative Bank Ltd.,Issuer
+287,Sri Vasavamba Co-operative Bank Ltd.,Issuer
+288,Standard Chartered Bank,PSP & Issuer
+289,State Bank of India,PSP & Issuer
+290,Sterling Urban Co-operative Bank Ltd.,Issuer
+291,Suco Souharda Sahakari Bank-Imps,Issuer
+292,Sudha Co-operative Urban Bank Ltd.,Issuer
+293,Sunderlal Sawji Urban Co-operative Bank Ltd.,Issuer
+294,Surat National Co-operative Bank Ltd.,Issuer
+295,Suryoday Small Finance Bank Limited,PSP & Issuer
+296,Suvarnayug Sahakari Bank Ltd.,Issuer
+297,Tamil Nadu Grama Bank,Issuer
+298,Tamilnad Mercantile Bank Limited,PSP & Issuer
+299,Telangana Grameena Bank,PSP & Issuer
+300,Telangana State Co-operative Apex Bank Ltd.,Issuer
+301,Textile Traders Co-operative Bank Limited,Issuer
+302,Thane Bharat Sahakari Bank Ltd.,Issuer
+303,Thane Janata Sahakari Bank,PSP & Issuer
+304,Thanjavur District Central Co-operative Bank,Issuer
+305,The A.P. Mahesh Co-operative Urban Bank Ltd.,Issuer
+306,The Abhinav Sahakari Bank Ltd.,Issuer
+307,The Adarsh Co-operative Urban Bank Ltd.,Issuer
+308,The Adilabad District Co-operative Central Bank Ltd.,Issuer
+309,The Agrasen Co-operative Urban Bank Ltd.,Issuer
+310,The Agrasen Nagari Sahakari Bank Ltd.,Issuer
+311,The Ahmedabad Mercantile Co-operative Bank Ltd.,Issuer
+312,The Ahmednagar District Central Co-operative Bank Ltd.,Issuer
+313,The Ajara Urban Co-operative Bank Ltd.,Issuer
+314,The Akola District Central Co-operativeBank Ltd.,Issuer
+315,The Akola Janata Commercial Co-operative Bank Ltd.,Issuer
+316,The Akola Urban Co-operative Bank Ltd.,Issuer
+317,The Amravati Zilla Parishad Shikshak Sahakari Bank,Issuer
+318,The Anand Mercantile Co-operative Bank Ltd.,Issuer
+319,The Andhra Pradesh State Co-operative Bank Ltd.,Issuer
+320,The Ap Rajarajeswari Mahila Co-operative Urban Bank Ltd.,Issuer
+321,The Ashta Peoples Co-operative Bank Ltd. Ashta,Issuer
+322,The Babasaheb Deshmukh Sahakari Bank Ltd.,Issuer
+323,The Banaskantha District Central Co-operative Bank Ltd.,Issuer
+324,The Banaskantha Mercantile Co-operative Bank Ltd.,Issuer
+325,The Baramati Sahakari Bank Limited,Issuer
+326,The Bardoli Nagrik Sahakari Bank Ltd.,Issuer
+327,The Baroda Central Co-operative Bank Ltd.,Issuer
+328,The Baroda City Co-operative Bank Ltd.,Issuer
+329,The Bavla Nagrik Sahakari Bank Ltd.,Issuer
+330,The Bellary Dist Co-operative Central Bank Ltd.,Issuer
+331,The Bhagyalakshmi Mahila Sahakari Bank Ltd.,Issuer
+332,The Bhagyodaya Co-operative Bank Ltd.,Issuer
+333,The Bharat Co-operative Bank Mumbai Ltd.,PSP & Issuer
+334,The Bharuch District Central Co-operative Bank Ltd.,Issuer
+335,The Bhuj Commercial Co-operative Bank Ltd.,Issuer
+336,The Bicholim Urban Co-operative Bank Ltd.,Issuer
+337,The Burdwan Central Co-operative Bank Ltd.,Issuer
+338,The Business Co-operative Bank Ltd.,Issuer
+339,The Chandwad Merchants Co-operative Bank Ltd.,Issuer
+340,The Chembur Nagarik Sahakari Bank Ltd.,Issuer
+341,The Chennai Central Co-operative Bank Ltd.,Issuer
+342,The Chiplun Urban Co-operative Bank Ltd.,Issuer
+343,The Coimbatore District Central Co-operative Bank Limited,Issuer
+344,The Commercial Co-operative Bank Ltd. Kolhapur,Issuer
+345,"The Commercial Co-operative Bank Ltd., Jamnagar",Issuer
+346,The Co-operative Bank of Mehsana Ltd.,Issuer
+347,The Co-operative Bank of Rajkot Ltd.,Issuer
+348,The Cosmos Co-operative Bank Ltd.,PSP & Issuer
+349,The Dahod Mercantile Co-operative Bank Ltd.,Issuer
+350,The Dahod Urban Co-operative Bank Ltd.,Issuer
+351,The Davangere Harihar Urban Sahakara Bank Niyamitha,Issuer
+352,The Dhanbad Central Co-operative Bank Ltd.,Issuer
+353,The District Central Co-operative Bank Ltd. Khammam,Issuer
+354,The District Co-operative Central Bank Ltd.Medak,Issuer
+355,The Eenadu Co-operativeUrban Bank Ltd.,Issuer
+356,The Erode District Central Co-operative Bank Ltd.,Issuer
+357,The Financial Co-operative Bank Ltd.,Issuer
+358,The Gadchiroli District Central Co-operative Bank Ltd.,Issuer
+359,The Gandevi Peoples Co-operative Bank Ltd.,Issuer
+360,The Gandhidham Co-operative Bank Ltd.,Issuer
+361,The Gandhinagar Nagarik Co-operative Bank Ltd.,Issuer
+362,The Gandhinagar Urban Co-operative Bank Ltd.,Issuer
+363,The Gayatri Co-operative Urban Bank Ltd.,Issuer
+364,The Godhra Urban Co-operative Bank Ltd.,Issuer
+365,The Greater Bombay Co-operative Bank Limited,PSP & Issuer
+366,The Gujarat State Co-operative Bank Ltd.,PSP & Issuer
+367,The Guntur Co-operative Urban Bank Ltd.,Issuer
+368,The Haryana State Co-operative Apex Bank Ltd.,Issuer
+369,The Hassan District Co-operative Central Bank Ltd.,Issuer
+370,The Hasti Co-operative Bank Ltd.,Issuer
+371,The Himachal Pradesh State Co-operative Bank Ltd.,Issuer
+372,The Idar Nagrik Sahakari Bank Limited,Issuer
+373,The Jalgaon Peoples Co.Op.Bank Ltd.,Issuer
+374,The Jamkhandi Urban Co-operative Bank Ltd.,Issuer
+375,The Jammu & Kashmir Bank Limited,PSP & Issuer
+376,The Jampeta Co-operative Urban Bank Ltd.,Issuer
+377,The Janata Co-operative Bank Ltd.,Issuer
+378,The Junagadh Commercial Co-operative Bank Ltd.,Issuer
+379,The Junagadh Jilla Sahakari Bank Ltd.,Issuer
+380,The Kaira District Central Co-operative Bank Ltd.,Issuer
+381,The Kakatiya Co-operative Urban Bank Ltd.,Issuer
+382,The Kakinada Co-operative Town Bank Ltd.,Issuer
+383,The Kalupur Commercial Co-operative Bank Ltd.,Issuer
+384,The Kangra Central Co-operative Bank Ltd.,Issuer
+385,The Karimnagar District Co-operative Central Bank Ltd.,Issuer
+386,The Karnataka State Co-operative Apex Bank Ltd.,Issuer
+387,The Karnavati Co-operative Bank Ltd.,Issuer
+388,The Kerala State Co-operative Bank Ltd.,Issuer
+389,The Khamgaon Urban Co-operative Bank Ltd.,Issuer
+390,The Khattri Co-operative Urban Bank Limited,Issuer
+391,The Kodagu District Co-operative Central Bank Ltd.,Issuer
+392,The Kodinar Taluka Co-operative Banking Union Ltd.,Issuer
+393,The Kodungallur Town Co-operative Bank Ltd.,Issuer
+394,The Kolhapur Urban Co-operative Bank Ltd.,Issuer
+395,The Kopargaon Peoples Co-operativeBank Ltd.,Issuer
+396,The Kottakkal Co-operative Urban Bank Ltd.,Issuer
+397,The Kranthi Co-operative Urban Bank Ltd.,Issuer
+398,The Kukarwada Nagarik Sahakari Bank Ltd.,Issuer
+399,The Kumbakonam Central Co-operative Bank Ltd.,Issuer
+400,The Latur Urban Co-operative Bank Ltd. Latur,Issuer
+401,The Lunawada Peoples Co-operative Bank Ltd.,Issuer
+402,The Maharashtra Mantralaya And Allied Offices Co-operative Bank Ltd.,Issuer
+403,The Maharashtra State Co-operative Bank Limited,PSP & Issuer
+404,The Mahaveer Co-operative Bank Ltd.,Issuer
+405,The Makarpura Industrial Estate Co-operative Bank Ltd.,Issuer
+406,The Malad Sahakari Bank Limited,Issuer
+407,The Mandvi Nagrik Sahakari Bank Ltd.,Issuer
+408,The Meghalaya Co-operative Apex Bank Ltd.,Issuer
+409,The Mehsana Nagarik Sahakari Bank Ltd.,Issuer
+410,The Merchants Liberal Co-operative Bank Ltd. Gadag,Issuer
+411,The Merchants Souharda Sahakara Bank Ni.,Issuer
+412,The Mizoram Co-operative Apex Bank Ltd.,Issuer
+413,The Modasa Nagarik Sahakari Bank Limited,Issuer
+414,The Municipal Co-operative Bank Ltd.,Issuer
+415,The Muslim Co-operative Bank Ltd. Pune,PSP & Issuer
+416,The Nainital Bank Ltd.,PSP & Issuer
+417,The Nalgonda Dist Co-operative Central Bank Ltd.,Issuer
+418,The Nanded Merchants Co-operative Bank Ltd.,Issuer
+419,The Nandura Urban Co-operative Bank Ltd. Nandura,Issuer
+420,The Naroda Nagrik Co-operative Bank Ltd.,Issuer
+421,The Nasik Merchants Co-operative Bank Ltd.,Issuer
+422,The National Co-operative Bank Ltd.,Issuer
+423,The Naval Dockyard Co-operative Bank,Issuer
+424,The Navnirman Co-operative Bank Ltd.,Issuer
+425,The Nawanagar Co-operative Bank Ltd.,Issuer
+426,The New Urban Co-operative Bank Ltd. Rampur,Issuer
+427,The Panchmahal District Co-operative Bank Ltd.,Issuer
+428,The Panipat Urban Co-operative Bank Ltd.,Issuer
+429,The Pimpalgaon Merchants Co-operative Bank Ltd.,Issuer
+430,The Pochampally Co-operative Urban Bank Ltd.,Issuer
+431,The Pratap Co-operative Bank Ltd.,Issuer
+432,The Raigad District Co-operative Bank Ltd. Alibag,Issuer
+433,The Railway Employees Co-operative Bank Ltd.,Issuer
+434,The Raipur Urban Mercantile Co-operative Bank Ltd.,Issuer
+435,The Rajasthan State Co-operative Bank Ltd.,Issuer
+436,The Rajkot Commercial Co-operative Bank,Issuer
+437,The Ranuj Nagrik Sahakari Bank Ltd.,Issuer
+438,The S.S.K. Co-operative Bank Ltd.,Issuer
+439,The Sabarkantha Dist. Cent. Co.Op. Bank Ltd.,Issuer
+440,The Sangamner Merchants Co-operative Bank Ltd.,Issuer
+441,The Sarvodaya Nagarik Sahakari Bank Ltd.,Issuer
+442,The Sarvodaya Sahakari Bank Ltd.,Issuer
+443,The Satara District Central Co-operative Bank Ltd.,Issuer
+444,The Satara Sahakari Bank Ltd.,Issuer
+445,The Saurashtra Co-operative Bank Ltd.,Issuer
+446,The Shahada Peoples Co-operative Bank Ltd.,Issuer
+447,SVC Co-operative Bank Ltd.,Issuer
+448,The Sirsi Urban Sahakari Bank Ltd.,Issuer
+449,The South Indian Bank Limited,PSP & Issuer
+450,The Sultans Battery Co-operative Urban Bank Ltd.,Issuer
+451,The Surat District Co-operative Bank,Issuer
+452,The Surat Mercantile Co-operative Bank Ltd.,Issuer
+453,The Surat Peoples Co-operative Bank Ltd.,PSP & Issuer
+454,The Sutex Co-operative Bank Ltd.,Issuer
+455,The Tamil Nadu State Apex Co-operative Bank Ltd.,PSP & Issuer
+456,The Thane Dist Central Co-operative . Bank Ltd.,Issuer
+457,The Tiruvannamalai District Central Co-operative Bank Ltd.,Issuer
+458,The Udaipur Mahila Urban Co-operative Bank Ltd.,Issuer
+459,The Udaipur Urban Co-operative Bank Ltd.,Issuer
+460,The Udupi Co-operative Town Bank Ltd.,Issuer
+461,The Umreth Urban Co-operative Bank Ltd.,Issuer
+462,The Union Co-operative Bank Ltd.,Issuer
+463,The Urban Co-operative Bank Ltd. Dharangaon,Issuer
+464,"The Urban Co-operative Bank Ltd. No 1758, Perinthalmanna",Issuer
+465,"The Uttarsanda Peoples Co-operative Bank Ltd., Uttarsanda",Issuer
+466,The Vaish Co-operative New Bank Ltd.,Issuer
+467,The Vallabh Vidyanagar Commercial Co-operative Bank Ltd.,Issuer
+468,The Varachha Co-operative Bank Ltd.,Issuer
+469,The Veraval Peoples Co-operative Bank Ltd.,Issuer
+470,"The Vijay Co-operative Bank Ltd., Ahmedabad",Issuer
+471,The Visakhapatnam Co-operative Bank Ltd.,Issuer
+472,The Vishweshwar Sahakari Bank Ltd.,Issuer
+473,The Warangal District Co-operative Central Bank Ltd.,Issuer
+474,The Zoroastrian Co-operative Bank Ltd.,Issuer
+475,Thetiruchirappalli District Central Co-operative Bank Ltd.,Issuer
+476,Thoothukudi District Central Co-operative Bank,Issuer
+477,Tirunelveli District Central Co-operative Bank Ltd.,Issuer
+478,Tirupati Urban Co-operative Bank Ltd.,Issuer
+479,Transcorp International Limited,PSP & PPI Issuer
+480,Transerv Limited,PSP & PPI Issuer
+481,Tri O Tech Solutions Private Ltd,PSP & PPI Issuer
+482,Tripura Gramin Bank,Issuer
+483,Tripura State Co-operative Bank Ltd.,Issuer
+484,Tumkur Grain Merchants Co-operative Bank Ltd.,Issuer
+485,UCO Bank,PSP & Issuer
+486,Udaipur Mahila Samrudhi Urban Co-operative Bank Ltd.,Issuer
+487,Ujjivan Small Finance Bank Limited,PSP & Issuer
+488,Uma Co-operative Bank Ltd.,Issuer
+489,Union Bank of India,PSP & Issuer
+490,Unity Small Finance Bank Limited,PSP & Issuer
+491,Unjha Nagarik Sahakari Bank Ltd.,Issuer
+492,Urban Co-operative erativa Bank Ltd. Siddharthnagar,Issuer
+493,Urban Co-operative Bank Ltd. Bareilly,Issuer
+494,Utkarsh Small Finance Bank Limited,PSP & Issuer
+495,Uttar Pradesh Co-operative Bank Ltd.,Issuer
+496,Uttarakhand Gramin Bank - Imps,Issuer
+497,Vaishya Nagari Sahakari Bank Ltd.,Issuer
+498,Vaishya Sahakari Bank Ltd.,Issuer
+499,Valmiki Urban Co-operative Bank Ltd.,Issuer
+500,Valsad District Central Co-operative Bank Ltd.,Issuer
+501,Vardhaman Mahila Co-operative Urban Bank Ltd.,Issuer
+502,Vasai Janata Sahakari Bank Ltd.,Issuer
+503,Vasai Vikas Sahakari Bank Ltd.,PSP & Issuer
+504,Vasundhara Mahila Nagari Sahakari Bank. Ltd. Ambejogai,Issuer
+505,Veerashaiva Sahakari Bank Ltd.,Issuer
+506,Vellore District Central Co-operative Bank,Issuer
+507,Vidarbha Merchants Urban Co-operative Bank Ltd.,Issuer
+508,Vijay Commercial Co-operative Bank Ltd.,Issuer
+509,Vikas Souharda Co-operative Bank Ltd.,Issuer
+510,Vikramaditya Nagrik Sahakari Bank,Issuer
+511,Villupuram District Central Co-operative Bank,Issuer
+512,Virudhunagar District Central Co-operative Bank,Issuer
+513,Vyavsayik Sahkari Bank Ltd.,Issuer
+514,Warangal Urban Co-operative Bank Ltd.,Issuer
+515,Yes Bank Limited Ybs,PSP & Issuer
+516,Zila Sahakari Bank Ltd. Lakhimpur Kheri,Issuer
+517,Sanmitra Mahila Nagari Sahakari Bank Maryadit Chandrapur,Issuer
+518,The Veraval Mercantile Co-operative Bank Ltd.,Issuer
+519,The Chandigarh State Co-operative Bank Ltd.,Issuer
+520,Ratnagiri District Central Co-operative Bank Ltd.,Issuer
+521,The Raichur District Central Co-operative Bank Ltd. Raichur,Issuer
+522,Sri Gokarnanath Co-operative Bank Ltd.,Issuer
+523,Hadagali Urban Co-operative Bank Ltd.,Issuer
+524,Sardar Singh Nagrik Sahkari Bank Maryadit Tikamgarh,Issuer
+525,"The Sarvodaya Sahakari Bank Ltd., Modasa",Issuer
+526,The Gandhi Gunj Co-operative Bank Ltd.,Issuer
+527,Ilkal Co-operative Bank Ltd. Ilkal,Issuer
+528,"Dr. Annasaheb Chougule Urban Co-operative Bank Ltd.,Peth Vadgaon",Issuer
+529,ICICI Bank Limited (PPI),PSP & PPI Issuer
+530,IDFC FIRST Bank Limited (PPI),PSP & PPI Issuer
+531,Balitikuri Co-operative Bank Ltd.,Issuer
+532,Wana Nagarik Sahakari Bank Ltd.,Issuer
+533,Lokvikas Nagari Sahkari Bank Ltd.,Issuer
+534,The Gandhidham Mercantile Co-operative Bank Ltd.,Issuer
+535,Contai Co-operative Bank Limited,Issuer
+536,"Shri Rukmini Sahakari Bank Ltd., Shrigonda",Issuer
+537,Chaitanya Mahila Bank,Issuer
+538,Sonbhadra Nagar Sahkari Bank Ltd.,Issuer
+539,Rapipay Fintech Private Limited,PSP & PPI Issuer
+540,Unimoni Financial Services Limited,PSP & PPI Issuer
+541,The Nasikroad Deolali Vyapari Sahakari Bank Ltd.,Issuer
+542,"Shri  D. T. Patil Co-Opertive Bank Ltd., Chikodi",Issuer
+543,Priyadarshani Urban Co-operative Bank Ltd. Kallam,Issuer
+544,Khardah Co-operative Bank Ltd.,Issuer
+545,Lakhimpur Urban Co-operative Bank Ltd.,Issuer
+546,Umiya Urban Co-operative Bank Maryadit Nagpur,Issuer
+547,The Shoranur Co-operative Urban Bank Ltd.,Issuer
+548,"Vilas Co-operative Bank Ltd., Latur",Issuer
+549,Jankalyan Urban Co-operative Bank Ltd.,Issuer
+550,PayU Payments Private Limited,PSP & PPI Issuer
+551,Shree Balaji Urban Co-operative Bank Ltd.,Issuer
+552,Shri Gajanan Maharaj Urban Co-operative Bank Ltd. Bhokardan,Issuer
+553,Dr. Appasaheb Urf Sa. Re. Patil Jaysingpur Udgaon Sahakari Bank Ltd. Jaysingpur,Issuer
+554,The Pioneer Urban Co-operative Bank Ltd.,Issuer
+555,The Mehsana District Central Co-operative Bank Ltd.,Issuer
+556,The Shillong Co-operative Urban Bank Ltd.,Issuer
+557,Mahalakshmi Co-operative Bank Ltd.,Issuer
+558,The Ambika Mahila Sahakari Bank Ltd. Ahmednagar,Issuer
+559,Vyaparik Audhyogik Sahakari Bank Ltd.,Issuer
+560,The Davangere Urban Co-operative Bank Ltd.,Issuer
+561,The Mumbai Mahanagarpalika Shikshan Vibhag Sahakari Bank,Issuer
+562,The Nadiad Peoples Co-operative Bank Ltd.,Issuer
+563,The Goa Urban Co-operative Bank Ltd.,Issuer
+564,"The Chikhli Urban Co-operative Bank Ltd., Chikhli",Issuer
+565,Siddheshwar Urban Co-operative Bank Mydt. Sillod,Issuer
+566,"Shriram Urban Co-operative Bank Ltd., Nagpur",Issuer
+567,Bhavani Urban Co-operative Bank Ltd. Georai,Issuer
+568,The Bhuj Mercantile Co-operative Bank Ltd.,Issuer
+569,Development Co-operative Bank Ltd.,Issuer
+570,The Godhra City Co-operative Bank Ltd. Godhra,Issuer
+571,The Quilon Co-operative Urban Bank,Issuer
+572,Vijayapura District Central Co-operative Bank,Issuer
+573,"Sri Ganapathi Urban Co-operative Bank Ltd., Sagar",Issuer
+574,The Washim Urban Co-operative Bank Ltd.,Issuer
+575,Shri Durgadevi Mahila Sahakari Bank Niyamith,Issuer
+576,Agroha Co–Operative Urban Bank Ltd.,Issuer
+577,The Panchsheel Mercantile Co-operative Bank Ltd.,Issuer
+578,The Chittoor District Co-operative Central Bank Ltd.,Issuer
+579,The Bangalore City Co-operative Bank Ltd.,Issuer
+580,Nyayamitra Sahakari Bank Niyamita,Issuer
+581,Bellad Bagewadi Urban Souharada Sahakari Bank Nyt,Issuer
+582,"Nandurbar Merchants Co-Operative Bank Ltd.,Nandurbar",Issuer
+583,"Bhausaheb Sahakari Bank Ltd., Udgir",Issuer
+584,"Bhausaheb Birajdar Urban Co-operative Bank Ltd., Omerga",Issuer
+585,Ebix Payment Services Private Limited,PSP & PPI Issuer
+586,Latur District Central Co-operative Bank,Issuer
+587,Bramhapuri Urban Co-operative Bank Ltd.,Issuer
+588,West Bengal Gramin Bank,Issuer
+589,Astha Mahila Nagrik Sahkari Bank,Issuer
+590,Balance Hero India Pvt Ltd.,PSP & PPI Issuer
+591,The Annasaheb Savant Co-operative Urban Bank Mahad Ltd.,Issuer
+592,Slice Small Finance Bank,PSP & Issuer
+593,510 Army Base Workshop Credit Co-operative Primary Bank Ltd.,Issuer
+594,The Muvattupuzha Urban Co-operative Bank,Issuer
+595,Basoda Nagrik Sahakari Bank Mydt Ganjbasoda,Issuer
+596,The Sarangpur Co-operative Bank Ltd.,Issuer
+597,The Santrampur Urban Co-operative Bank Ltd.,Issuer
+598,"Prathamik Shikshak Sahakari Bank Ltd., Satara",Issuer
+599,Teachers Co-operative Bank Ltd.,Issuer
+600,The Rander Peoples Coop Bank Ltd.,Issuer
+601,"Omprakash Deora Peoples Co-operative Bank Ltd., Hingoli",Issuer
+602,Shri Laxmikrupa Urban Co - Op Bank Ltd.,Issuer
+603,The Punjab State Co-operative Bank,Issuer
+604,"Ramrajya Sahakari Bank Ltd., Pune",Issuer
+605,Mumbai District Central Co-operative Bank Ltd.,Issuer
+606,The Chitnavispura Sahakari Bank Ltd.,Issuer
+607,The Ankola Urban Co-operative Bank Ltd.,Issuer
+608,Yeshwant Nagari Sahakari Bank Ltd.,Issuer
+609,The Shirpur Peoples Co-operative Bank Ltd.,Issuer
+610,"Mahesh Urban Co-operative Bank Ltd.,Ahmedpur",Issuer
+611,"Vyapari Sahakari Bank Maryadit,Solapur",Issuer
+612,Sankheda Nagrik Sahakari Bank Ltd.,Issuer
+613,Merchants Co-operative Bank Ltd. Tiptur,Issuer
+614,Paul Merchants Finance Private Limited,PSP & PPI Issuer
+615,Krishna Sahakari Bank Ltd.,Issuer
+616,Gautam Sahakari Bank Ltd.,Issuer
+617,Obopay Mobile Technology India Private Limited,PSP & PPI Issuer
+618,Koilkuntla Co-operative Bank Ltd.,Issuer
+619,The Karad Urban Co-operative Bank Ltd.,Issuer
+620,Durgapur Steel Peoples Coop Bank Ltd.,Issuer
+621,The Azad Co-operative Bank Ltd. Gadag,Issuer
+622,Lala Urban Co-operative Bank Ltd.,Issuer
+623,The West Bengal State Co-operative Bank Ltd.,Issuer
+624,Shree Thyagaraja Co-operative Bank Limited,Issuer
+625,Shri Shiveshwar Nagari Sahakari Bank Ltd.,Issuer
+626,Nidhi Co-operative Bank Ltd.,Issuer
+627,Hyderabad District Coop Central Bank Ltd.,Issuer
+628,Tirumala Co-operative Urban Bank Ltd.,Issuer
+629,Sahakarmaharshi Bhausaheb Thorat Amrutvahini Sahakari Bank,Issuer
+630,PhonePe Limited,PSP & PPI Issuer
+631,Yes Bank Limited (PPI),PSP & PPI Issuer
+632,The Mudalagi Co-operative Bank Ltd. Mudalagi,Issuer
+633,Nav Jeevan Co-operative Bank Limited,Issuer
+634,Nileshwar Co-operative Urban Bank Ltd.,Issuer
+635,Shri Mahavir Urban Co-operative Bank Ltd.,Issuer
+636,Shinhan Bank,Issuer
+637,Hindon Mercantile Ltd.,PSP & PPI Issuer
+638,Intergral Urban Co-operative Bank Ltd.,Issuer
+639,Standard Urban Co-operative Bank Lts,Issuer
+640,The Ottapalam Co-operative Urban Bank Ltd.,Issuer
+641,Tamluk Ghatal Central Co-operative Bank Ltd.,Issuer
+642,The Accountant General'S Office Employees' Co-operative Bank Ltd.,Issuer
+643,Kangra Co-operative Bank Ltd.,Issuer
+644,The Grain Merchants Co-operative Bank Ltd.,Issuer
+645,Balusseri Co-operative Urban Bank Ltd.,Issuer
+646,Solapur Siddheshwar Sahakari Bank Ltd.,Issuer
+647,Bhingar Urban Co-operative Bank,Issuer
+648,The Vani Merchants Co-operative Bank,Issuer
+649,The Payyanur Co-operative Town Bank Ltd.,Issuer
+650,Shri Kanyaka Nagari Sahakari Bank Ltd.,Issuer
+651,"The Rayat Sevak Co-operative Bank Ltd., Satara",Issuer
+652,Mugberia Central Co-operative Bank Ltd.,Issuer
+653,Shree Mahayogi Lakshmamma Co-operative Bank Ltd.,Issuer
+654,Smart Payments Solutions Pvt Ltd.,PSP & PPI Issuer
+655,Mobilepe Fintech Private Limited,PSP & PPI Issuer
+656,Transaction Analysts (India) Private Limited,PSP & PPI Issuer
+657,The Krishna District Co-operative Central Bank Ltd.,Issuer
+658,The Rajajinagar Co-operative Bank Ltd.,Issuer
+659,"Laxmi Sahakari Bank Niyamit, Guledgudd",Issuer
+660,The Coastal Urban Co-operative Bank Ltd.,Issuer
+661,Jila Sahakari Kendriya Bank Maryadit Vidisha,Issuer
+662,Dreampurse Technologies Private Limited,PSP & PPI Issuer
+663,The Tirupati Co-operative Bank Ltd.,Issuer
+664,The Mattancherry Sarvajanik Co-operative Bank Ltd.,Issuer
+665,Padmavathi Co-operative Urban Bank Limited,Issuer
+666,"Yadrav Co-operative Bank Ltd., Yadrav",Issuer
+667,The Bengaluru District Central Co-operative Bank Ltd.,Issuer
+668,Jilasahakari Kendriya Bank Maryadit Jagdalpur,Issuer
+669,Hooghly District Central Co-operative Bank Ltd.,Issuer
+670,Shri Shivayogi Murughendra Swami Urban Co-operative Bank Ltd.,Issuer
+671,HDFC Bank Limited (PPI),PSP & PPI Issuer
+672,"Vidyasagar Central Co-operative Bank Ltd., Midnapore",Issuer
+673,The Mysore And Chamarajanagar District Co-operative Central Bank Ltd.,Issuer
+674,The Kanara Dcc Bank Ltd. Sirsi,Issuer
+675,Sikkim State Co-operative Bank Ltd.,Issuer
+676,Maharana Pratap Co-operative Urban Bank Ltd.,Issuer
+677,The Sardargunj Mercantile Co-operative Bank Ltd. Patan,Issuer
+678,The Chikmagalur District Co-operative Central Bank Ltd.,Issuer
+679,Amica Payment Services Private Limited,PSP & PPI Issuer
+680,Pragati Sahakari Bank Ltd.,Issuer
+681,Bharati Sahakari Bank Ltd. Pune,Issuer
+682,Malda District Central Co-operative Bank Ltd.,Issuer
+683,The South Canara District Co-operative Bank Ltd.,Issuer
+684,The District Co-operative Central Bank Ltd. Eluru,Issuer
+685,Odisha Grameen Bank,Issuer
+686,Col RD Nikam Sainik Sahakari Bank Ltd.,Issuer
+687,The Chopda Peoples Co-operative Bank Ltd.,Issuer
+688,Sri Potti Sriramulu Nellore DCCB Ltd.,Issuer
+689,Pandharpur Merchants Co-operative Bank Ltd. Pandharpur,Issuer
+690,I Money Pay Private Limited,PSP & PPI Issuer
+691,Janata Co-operative Bank Ltd. Malegaon,Issuer
+692,Belagavi Shree Basaveshwar Co-operative Bank Ltd.,Issuer
+693,"The Pachhapur Urban Co-operative Bank Ltd.,Pachhapur",Issuer
+694,The Kachchh District Central Co-operative Bank Ltd.,Issuer
+695,Nagpur Nagarik Sahakari Bank Ltd.,Issuer
+696,The Niphad Urban Co-operative Bank Ltd.,Issuer
+697,Loknete Dattaji Patil Sahakari Bank Ltd.,Issuer
+698,Neelkanth Co-operative Bank Ltd. Solapur,Issuer
+699,The Malegaon Merchant Co-operative Bank Ltd.,Issuer
+700,DCCB Visakhapatnam,Issuer
+701,"Ahmednagar Zilla Prathamik Shikshak Sahakari Bank Ltd., Ahilyanagar",Issuer
+702,The Hotel Industrialists Co-operative Bank Ltd.,Issuer
+703,The Calicut Co-operative Urban Bank Limited,Issuer
+704,Bank of Bahrain And Kuwait B.S.C,Issuer
+705,The Payyoli Co-operative Urban Bank Ltd.,Issuer
+706,M D Pawar Peoples Co-operative Bank Limited,Issuer
+707,The Surendranagar District Co-operative Bank Ltd.,Issuer
+708,Jankalyan Co-operative Bank Ltd. Nashik,Issuer
+709,Churu Zila Urban Co-operative Bank Ltd.,Issuer
+710,The District Co-operative Central Bank Ltd. Srikakulam,Issuer
+711,Revolut Payments India Private Limited,PSP & PPI Issuer
+712,Premium Ebusiness Ventures Private Limited,PSP & PPI Issuer
+713,Universal Co-operative Urban Bank Ltd.,Issuer
+714,The Tirur Urban Co-operative Bank Ltd.,Issuer
+715,Shree Talaja Nagrik Sahakari Bank Ltd.,Issuer
+716,The Bhandara Urban Co- Operative Bank Limited,Issuer
+717,DCCB Mahabubnagar,PSP & Issuer
+718,The Belagavi District Central Co-operative Bank Ltd.,Issuer
+719,JPMorgan Chase Bank,PSP
+720,Manappuram Finance Limited,PSP & PPI Issuer
+721,The Mansa Nagrik Sahkari Bank Ltd.,Issuer
+722,Krishna Urban Co-operative Bank Ltd. Kaij,Issuer
+723,Pravara Sahakari Bank Ltd.,Issuer
+724,Seven Hills Co-operative Urban Bank Ltd.,Issuer
+725,The Gandhi Co-operative Bank Ltd.,Issuer
+726,The Aryapuram Co-operative Urban Bank Ltd.,Issuer
+727,Bapuji Co-operative Bank Ltd.,Issuer
+728,Pachora Peoples Co-operative Bank Ltd.,Issuer
+729,Zila Sahkari Bank Ltd.Meerut,Issuer
+730,Wardhaman Urban Co-operative Bank Ltd. Nagpur,Issuer
+731,In-Solutions Global Limited,PSP & PPI Issuer
+732,The Jalna Peoples Co-operative Bank Ltd. Jalna,Issuer
+733,The Jamnagar District Co-operative Bank,Issuer
+734,Rajpipla Nagrik Sahakari Bank Ltd.,Issuer
+735,The Palghat Co-operative Urban Bank Ltd.,Issuer
+736,Vasavi MSCM Co-operative Bank Ltd.,Issuer
+737,Shiva Sahakari Bank Niyamitha Tarikere,Issuer
+738,The Sircilla Co-operative Urban Bank Ltd.,Issuer
+739,The Eluri Co-operative Urban Bank Limited,Issuer
+740,Nehat Tech Solutions Private Limited,PSP & PPI Issuer
+741,Mswipe Technologies Private Limited,PSP & PPI Issuer
+742,Janata Sahakari Bank Ltd. Dharashiv,Issuer
+743,The Madanapalle Co-operative Town Bank Ltd. Madanapalle,Issuer
+744,Barclays Bank PLC,PSP & Issuer
+745,Devi Gayatri Co-operative Urban Bank,Issuer
+746,Sardarganj Mercantile Co-operative Bank Ltd.,Issuer
+747,"The Cardamom Merchants Co-operative Bank Ltd., Haveri",Issuer
+748,Shri Shantappanna Miraji Urban Co-operative Bank Ltd. Chikodi,Issuer
+749,Jugalkishor Tapdiya Shree Mahesh Urban Co-operative Bank,Issuer
+750,Shiva Sahakari Bank Niyamitha Davangere,Issuer
+751,Shankar Nagari Sahakari Bank Ltd. Nanded,Issuer
+752,Pockket Payment Technologies Private Limited,PSP & PPI Issuer
+753,The Ghoti Merchants Co-operative Bank Ltd. Ghoti,Issuer
+754,Sanmitra Urban Co-operative Bank Ltd. Akola,Issuer
+755,Shri. Govardhansinghji Raghuvanshi Sahakari Bank Ltd.Nandurbar,Issuer
+756,Pay10 Services Private Limited,PSP & PPI Issuer
+757,Madhya Pradesh Gramin Bank,Issuer
+758,The Amalner Co-operative Urban Bank Ltd.,Issuer
+759,The Satana Merchants Co-operative Bank Ltd.,Issuer
+760,Sangli Urban Co-operative Bank Ltd.,Issuer
+761,The Jamnagar Peoples Co-operative Bank Ltd.,Issuer
+762,The Maharaja Co-operative Urban Bank Ltd.,Issuer
+763,Aditya Birla Capital Digital Ltd.,PSP & PPI Issuer
